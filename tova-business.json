@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-03T02:55:17.539Z",
+  "slug": "accesspm",
+  "name": "Access PM Ltd",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Real estate agents",
+    "niche": "real estate agents",
+    "group": "Professional services"
+  },
+  "contact": {
+    "phone": "+64274712094",
+    "email": "deb.chapman@accesspm.co.nz",
+    "address": "58 Mansfield Ave, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1715473085388211"
+  },
+  "about": {
+    "overview": "Locally owned and operated by Deb Chapman; an experienced body corporate and residential property manager.",
+    "tagline": "Access Property Management"
+  },
+  "before": {
+    "url": "http://Www.accesspm.co.nz/",
+    "domain": "accesspm.co.nz",
+    "finalUrl": "https://www.accesspm.co.nz/",
+    "title": "Access Property Management",
+    "pages": 5,
+    "score": 41,
+    "assessedAt": "2026-12-02T14:30:11.856Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2016, 10 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/access-pm/",
+    "repoUrl": "https://github.com/tova-studio/access-pm",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-03T02:55:17.539Z"
+  }
+}
